@@ -1,0 +1,112 @@
+canonical_identifier: bkk:krp/KR6k0218/v1
+canonical_location: https://kanripo.org/bkk/KR6k0218/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 補續芝園集
+  identifiers:
+    alt_id:
+    - X59n1106
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X59/X59n1106.xml
+    old_id: X59n1106
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0218_000.yaml, hash: 'sha256:a13e18b5eab97e9fc0cc1b5a95c6b0a14b25e99bfe328a53b98064a367ebc68f'}
+  - {seq: 1, filename: KR6k0218_001.yaml, hash: 'sha256:6d77f221f0ee9efb5c49f96449329a2b724cf066e78c24e28e2825c2a2b6fbd5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0218_001.markers.yaml, hash: 'sha256:f4ba5c2f3274b000d6c5866ce30cc74f6802941a88f253941bed87d62abaf5a8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4026
+  label: 補續芝園集
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-2
+    span:
+    - body
+    - 54
+    - 54
+  label: 台州順感院輪藏記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-3
+    span:
+    - body
+    - 982
+    - 982
+  label: 秀州普照院多寶塔記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-4
+    span:
+    - body
+    - 1573
+    - 1573
+  label: 無量院彌陀像記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-5
+    span:
+    - body
+    - 2229
+    - 2229
+  label: 台州慈德院重修大殿記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-6
+    span:
+    - body
+    - 2708
+    - 2708
+  label: 越州龍泉彌陀閣記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0218_X_001-mulu-7
+    span:
+    - body
+    - 3162
+    - 3162
+  label: 明州經院三聖立像記
+  type: mulu
+  level: 1
+hash: sha256:b363666a00ebebecff753096b2d3ca8d0d04a985a0bb4ba57bc53c7098d2e553
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

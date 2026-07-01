@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0218/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 補續芝園集
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X59/X59n1106.xml
+    old_id: X59n1106
+hash: sha256:a13e18b5eab97e9fc0cc1b5a95c6b0a14b25e99bfe328a53b98064a367ebc68f

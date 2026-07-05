@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0218_000.yaml, hash: 'sha256:a13e18b5eab97e9fc0cc1b5a95c6b0a14b25e99bfe328a53b98064a367ebc68f'}
-  - {seq: 1, filename: KR6k0218_001.yaml, hash: 'sha256:6d77f221f0ee9efb5c49f96449329a2b724cf066e78c24e28e2825c2a2b6fbd5'}
+  - {seq: 1, filename: KR6k0218_001.yaml, hash: 'sha256:55aa5c0c6f10abc9c63d90fdb87f99b7e73157cae121d087e3572bc8d297b1c0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0218_001.markers.yaml, hash: 'sha256:f4ba5c2f3274b000d6c5866ce30cc74f6802941a88f253941bed87d62abaf5a8'}
+  - {seq: 0, role: markers, filename: assets/KR6k0218_000.markers.yaml, hash: 'sha256:bd7b3c5d53a1123098cecfac52bcb3c53ad17c23d212b3c5722988c7f1e4eda8'}
+  - {seq: 1, role: markers, filename: assets/KR6k0218_001.markers.yaml, hash: 'sha256:942a51cc8da3b35349790e0ecaee5a341bce454921005065808c1e480a068926'}
 table_of_contents:
 - ref:
     seq: 1
@@ -106,7 +107,4 @@ table_of_contents:
   label: 明州經院三聖立像記
   type: mulu
   level: 1
-hash: sha256:b363666a00ebebecff753096b2d3ca8d0d04a985a0bb4ba57bc53c7098d2e553
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a84a28170582e0c0bdddd4cd3c775a6de074e0ac5130697eecaf0890df79a50f

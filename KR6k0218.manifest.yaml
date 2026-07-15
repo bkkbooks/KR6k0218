@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0218/v1
 canonical_location: https://kanripo.org/bkk/KR6k0218/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 補續芝園集
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0218_000.yaml, hash: 'sha256:a13e18b5eab97e9fc0cc1b5a95c6b0a14b25e99bfe328a53b98064a367ebc68f'}
-  - {seq: 1, filename: KR6k0218_001.yaml, hash: 'sha256:55aa5c0c6f10abc9c63d90fdb87f99b7e73157cae121d087e3572bc8d297b1c0'}
+  - {seq: 1, filename: KR6k0218_001.yaml, hash: 'sha256:507b1ee5de403306758435d1b145074adcec0ef5f4e76b7fa469cdaf9e931f30'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0218_000.markers.yaml, hash: 'sha256:bd7b3c5d53a1123098cecfac52bcb3c53ad17c23d212b3c5722988c7f1e4eda8'}
-  - {seq: 1, role: markers, filename: assets/KR6k0218_001.markers.yaml, hash: 'sha256:942a51cc8da3b35349790e0ecaee5a341bce454921005065808c1e480a068926'}
+  - {seq: 1, role: markers, filename: assets/KR6k0218_001.markers.yaml, hash: 'sha256:36d9c358660d3935440856b3dfd827d49d5e3eb65a0f29d662b48fec835c9b60'}
 table_of_contents:
 - ref:
     seq: 1
@@ -107,4 +107,7 @@ table_of_contents:
   label: 明州經院三聖立像記
   type: mulu
   level: 1
-hash: sha256:a84a28170582e0c0bdddd4cd3c775a6de074e0ac5130697eecaf0890df79a50f
+hash: sha256:8b3d89d1c11a1f7a6e8f27b5bd362cc18ffc9c3fea34b1b1122cc927de1e935c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
